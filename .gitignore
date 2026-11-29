@@ -38,4 +38,7 @@ google-services.json
 
 mock-ups/
 
-
+# Binaries & IDE
+*.exe
+.idea/
+build/
